@@ -1,0 +1,15 @@
+{
+  "name": "rupali-jadhav-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0" },
+  "dependencies": {
+    "@fontsource/dancing-script": "^5.2.6",
+    "@fontsource-variable/bricolage-grotesque": "^5.2.6",
+    "@fontsource-variable/familjen-grotesk": "^5.2.6",
+    "gsap": "^3.14.2",
+    "lenis": "^1.3.17",
+    "vite": "^7.2.2"
+  }
+}
