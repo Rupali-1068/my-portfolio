@@ -1,0 +1,585 @@
+{
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "background": "#E7AD44",
+  "frames": [
+    {
+      "file": "/frames/frame-000.webp",
+      "angle": 180.0,
+      "sourceFrame": 0,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-001.webp",
+      "angle": 187.5,
+      "sourceFrame": 1,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-002.webp",
+      "angle": 195.0,
+      "sourceFrame": 2,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-003.webp",
+      "angle": 202.5,
+      "sourceFrame": 3,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-004.webp",
+      "angle": 210.0,
+      "sourceFrame": 4,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-005.webp",
+      "angle": 217.5,
+      "sourceFrame": 5,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-006.webp",
+      "angle": 225.0,
+      "sourceFrame": 6,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-007.webp",
+      "angle": 232.5,
+      "sourceFrame": 7,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-008.webp",
+      "angle": 240.0,
+      "sourceFrame": 8,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-009.webp",
+      "angle": 247.5,
+      "sourceFrame": 9,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-010.webp",
+      "angle": 255.0,
+      "sourceFrame": 10,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-011.webp",
+      "angle": 262.5,
+      "sourceFrame": 11,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-012.webp",
+      "angle": 270.0,
+      "sourceFrame": 12,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-013.webp",
+      "angle": 270.0,
+      "sourceFrame": 13,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-014.webp",
+      "angle": 270.0,
+      "sourceFrame": 14,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-015.webp",
+      "angle": 270.0,
+      "sourceFrame": 15,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-016.webp",
+      "angle": 270.0,
+      "sourceFrame": 16,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-017.webp",
+      "angle": 270.0,
+      "sourceFrame": 17,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-018.webp",
+      "angle": 270.0,
+      "sourceFrame": 18,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-019.webp",
+      "angle": 270.0,
+      "sourceFrame": 19,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-020.webp",
+      "angle": 270.0,
+      "sourceFrame": 20,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-021.webp",
+      "angle": 270.0,
+      "sourceFrame": 21,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-022.webp",
+      "angle": 270.0,
+      "sourceFrame": 22,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-023.webp",
+      "angle": 270.0,
+      "sourceFrame": 23,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-024.webp",
+      "angle": 270.0,
+      "sourceFrame": 24,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-025.webp",
+      "angle": 277.5,
+      "sourceFrame": 25,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-026.webp",
+      "angle": 285.0,
+      "sourceFrame": 26,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-027.webp",
+      "angle": 292.5,
+      "sourceFrame": 27,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-028.webp",
+      "angle": 300.0,
+      "sourceFrame": 28,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-029.webp",
+      "angle": 307.5,
+      "sourceFrame": 29,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-030.webp",
+      "angle": 315.0,
+      "sourceFrame": 30,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-031.webp",
+      "angle": 318.75,
+      "sourceFrame": 31,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-032.webp",
+      "angle": 322.5,
+      "sourceFrame": 32,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-033.webp",
+      "angle": 326.25,
+      "sourceFrame": 33,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-034.webp",
+      "angle": 330.0,
+      "sourceFrame": 34,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-035.webp",
+      "angle": 333.75,
+      "sourceFrame": 35,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-036.webp",
+      "angle": 337.5,
+      "sourceFrame": 36,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-037.webp",
+      "angle": 341.25,
+      "sourceFrame": 37,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-038.webp",
+      "angle": 345.0,
+      "sourceFrame": 38,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-039.webp",
+      "angle": 348.75,
+      "sourceFrame": 39,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-040.webp",
+      "angle": 352.5,
+      "sourceFrame": 40,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-041.webp",
+      "angle": 356.25,
+      "sourceFrame": 41,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-042.webp",
+      "angle": 0.0,
+      "sourceFrame": 42,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-043.webp",
+      "angle": 0.0,
+      "sourceFrame": 43,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-044.webp",
+      "angle": 0.0,
+      "sourceFrame": 44,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-045.webp",
+      "angle": 0.0,
+      "sourceFrame": 45,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-046.webp",
+      "angle": 0.0,
+      "sourceFrame": 46,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-047.webp",
+      "angle": 0.0,
+      "sourceFrame": 47,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-048.webp",
+      "angle": 0.0,
+      "sourceFrame": 48,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-049.webp",
+      "angle": 0.0,
+      "sourceFrame": 49,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-050.webp",
+      "angle": 0.0,
+      "sourceFrame": 50,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-051.webp",
+      "angle": 0.0,
+      "sourceFrame": 51,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-052.webp",
+      "angle": 0.0,
+      "sourceFrame": 52,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-053.webp",
+      "angle": 0.0,
+      "sourceFrame": 53,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-054.webp",
+      "angle": 0.0,
+      "sourceFrame": 54,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-055.webp",
+      "angle": 0.0,
+      "sourceFrame": 55,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-056.webp",
+      "angle": 0.0,
+      "sourceFrame": 56,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-057.webp",
+      "angle": 7.5,
+      "sourceFrame": 57,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-058.webp",
+      "angle": 15.0,
+      "sourceFrame": 58,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-059.webp",
+      "angle": 22.5,
+      "sourceFrame": 59,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-060.webp",
+      "angle": 30.0,
+      "sourceFrame": 60,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-061.webp",
+      "angle": 37.5,
+      "sourceFrame": 61,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-062.webp",
+      "angle": 45.0,
+      "sourceFrame": 62,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-063.webp",
+      "angle": 50.62,
+      "sourceFrame": 63,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-064.webp",
+      "angle": 56.25,
+      "sourceFrame": 64,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-065.webp",
+      "angle": 61.88,
+      "sourceFrame": 65,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-066.webp",
+      "angle": 67.5,
+      "sourceFrame": 66,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-067.webp",
+      "angle": 73.12,
+      "sourceFrame": 67,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-068.webp",
+      "angle": 78.75,
+      "sourceFrame": 68,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-069.webp",
+      "angle": 84.38,
+      "sourceFrame": 69,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-070.webp",
+      "angle": 90.0,
+      "sourceFrame": 70,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-071.webp",
+      "angle": 90.0,
+      "sourceFrame": 71,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-072.webp",
+      "angle": 90.0,
+      "sourceFrame": 72,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-073.webp",
+      "angle": 90.0,
+      "sourceFrame": 73,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-074.webp",
+      "angle": 90.0,
+      "sourceFrame": 74,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-075.webp",
+      "angle": 90.0,
+      "sourceFrame": 75,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-076.webp",
+      "angle": 90.0,
+      "sourceFrame": 76,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-077.webp",
+      "angle": 90.0,
+      "sourceFrame": 77,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-078.webp",
+      "angle": 90.0,
+      "sourceFrame": 78,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-079.webp",
+      "angle": 101.25,
+      "sourceFrame": 79,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-080.webp",
+      "angle": 112.5,
+      "sourceFrame": 80,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-081.webp",
+      "angle": 123.75,
+      "sourceFrame": 81,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-082.webp",
+      "angle": 135.0,
+      "sourceFrame": 82,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-083.webp",
+      "angle": 146.25,
+      "sourceFrame": 83,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-084.webp",
+      "angle": 157.5,
+      "sourceFrame": 84,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-085.webp",
+      "angle": 168.75,
+      "sourceFrame": 85,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-086.webp",
+      "angle": 180.0,
+      "sourceFrame": 86,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-087.webp",
+      "angle": 180.0,
+      "sourceFrame": 87,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-088.webp",
+      "angle": 180.0,
+      "sourceFrame": 88,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-089.webp",
+      "angle": 180.0,
+      "sourceFrame": 89,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-090.webp",
+      "angle": 180.0,
+      "sourceFrame": 90,
+      "neutral": false
+    },
+    {
+      "file": "/frames/frame-091.webp",
+      "angle": 198,
+      "sourceFrame": 91,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-092.webp",
+      "angle": 216,
+      "sourceFrame": 92,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-093.webp",
+      "angle": 234,
+      "sourceFrame": 93,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-094.webp",
+      "angle": 252,
+      "sourceFrame": 94,
+      "neutral": true
+    },
+    {
+      "file": "/frames/frame-095.webp",
+      "angle": 270,
+      "sourceFrame": 95,
+      "neutral": true
+    }
+  ],
+  "spokes": []
+}
